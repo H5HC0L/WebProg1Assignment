@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+    <script src="reusable.js"></script>
+    <script src="css.js" defer></script>
+</head>
+<body>
+    <div id="reusable-placeholder"></div>
+    <div class="container">
+        <div class="left">
+            <div class="label-container">
+                <div class="label">
+                    <label for="veltolas" >V.Eltolas:</label>
+                    <input type="number" id="veltolas" name="veltolas" oninput="vEltolas(event)">
+                </div>
+                <div class="label">
+                    <label for="feltolas" >F.Eltolas:</label>
+                    <input type="number" id="feltolas" name="feltolas" oninput="fEltolas(event)">
+                </div>
+                <div class="label">
+                    <label for="forgatas" >Forgatas:</label>
+                    <input type="number" id="forgatas" name="forgatas" oninput="forgatas(event)">
+                </div>
+                <div class="label">
+                    <label for="meretezes" >Meretezes:</label>
+                    <input type="number" id="meretezes" name="meretezes" oninput="meretezes(event)">
+                </div>
+                <div class="label">
+                    <label for="ferdites" >Ferdites:</label>
+                    <input type="number" id="ferdites" name="ferdites" oninput="ferdites(event)">
+                </div>
+            </div>
+            <div class="divbutton">
+                <button id="reset" onclick="reset()">
+                Transzformaciok torlese
+            </button>
+            </div>
+        </div>
+        <div class="right">
+            <main>
+                <div id="box"></div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

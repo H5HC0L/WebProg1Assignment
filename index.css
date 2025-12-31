@@ -1,0 +1,42 @@
+body{
+    background-color: lightsalmon;
+}
+.odd{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    margin-right: 20px;
+    margin-left: 20px;
+    height: 200px;
+}
+.imgOdd{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-right: 40px;
+    height: 150px;
+    width: 250px;
+}
+.textOdd{
+    font-style: italic;
+    font-weight: 100;
+    margin-right: 20px;
+}
+.even{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    margin-right: 20px;
+    margin-left: 20px;
+    height: 200px;
+}
+.imgEven{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 40px;
+    height: 150px;
+    width: 250px;
+}
+.textEven{
+    font-style: italic;
+    font-weight: 100;
+}

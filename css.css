@@ -1,0 +1,50 @@
+.container{
+    padding-top: 0%;
+    margin-top: 0%;
+    display: flex;
+    height: 500px;
+}
+.right{
+    flex: 3;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    flex: 2;
+    background-color: gray;
+}
+.label-container{
+    justify-items: center;
+    padding-right: 20px;
+}
+.label{
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+.divbutton{
+    display: flex;
+    justify-content: center;
+}
+button{
+    width: 100%;
+    margin: 20px;
+    margin-top: 5%;
+    height: 30px;
+}
+main{   
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#box{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transition: transform 0.3s linear;
+}

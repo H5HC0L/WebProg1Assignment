@@ -1,0 +1,31 @@
+.add-activity{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 20px;
+}
+.add-activity input{
+    width: 75%;
+    height: 20px;
+    background-color: lightgrey;
+}
+.add-activity button{
+    width: 15%;
+    height: 25px;
+    background-color: lightgrey;
+}
+.counter{
+    padding-left: 20px;
+}
+ul.todo-list{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.todo-list li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem;
+    background: #e0e0e0;
+    border-radius: 0.5rem;
+}
